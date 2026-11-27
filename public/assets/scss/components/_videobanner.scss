@@ -1,0 +1,137 @@
+
+.video-banner-hero {
+  --bg-deep: #0a0e1f;
+  --ink: #f5f6fb;
+  --muted: #9aa1c2;
+  --accent-cyan: #2ee6e6;
+  position: relative;
+  isolation: isolate;
+  min-height: 92vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--bg-deep);
+  color: var(--ink);
+  font-family: var(--font-body);
+  text-align: center;
+  margin-top: -90px !important;
+
+  @media (max-width: 600px) {
+    min-height: 100svh;
+  }
+}
+
+.video-banner-media-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.video-banner-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  filter: saturate(0.9) brightness(0.85);
+  transition: opacity 0.6s ease;
+
+  &.video-banner-video--loaded {
+    opacity: 0.4;
+  }
+}
+
+.video-banner-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 88px) clamp(20px, 5vw, 64px) clamp(48px, 7vw, 96px);
+}
+
+.video-banner-headline {
+  margin: 0 auto clamp(20px, 3vw, 32px);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+  font-size: clamp(2.6rem, 6.4vw, 5.2rem);
+  max-width: 18ch;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55);
+}
+
+.video-banner-headline-line {
+  display: block;
+   margin-top: 100px!important;
+}
+
+.video-banner-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 28px);
+  margin-bottom: 0;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
+}
+
+.video-banner-date-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-display);
+}
+
+.video-banner-date-small {
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(1.2rem, 2.3vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+
+.video-banner-date-divider {
+  width: 2px;
+  align-self: stretch;
+  background: var(--accent-cyan);
+  opacity: 0.7;
+}
+
+.video-banner-date-year {
+  font-size: clamp(2.6rem, 5vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.video-banner-location-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(245, 246, 251, 0.08);
+  border: 1px solid rgba(245, 246, 251, 0.18);
+  backdrop-filter: blur(6px);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+
+  svg {
+    color: var(--accent-cyan);
+    flex-shrink: 0;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .video-banner-video {
+    transition: none;
+  }
+}
+

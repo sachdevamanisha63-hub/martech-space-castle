@@ -1,0 +1,49 @@
+@use '../../utils/' as * ;
+
+/*============= HEADER CSS AREA ===============*/
+.sub-menu {
+  position: absolute;
+  // ... aapki purani styles
+
+  li.has-dropdown {
+    position: relative;
+
+    &:hover {
+      > .deep-menu {
+        display: block !important;
+      }
+    }
+
+    /* --- Spacing Thodi Kam Ki --- */
+    .deep-menu {
+      display: none;
+      position: static !important; 
+      width: 100% !important;
+      box-shadow: none !important; 
+      background: transparent !important; 
+      
+      /* Internship text ke turant baad chipkane ke liye */
+      margin-top: 4px !important;    // Gap ko kam kiya (pehle 8px tha)
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+      padding-left: 12px !important; // Thoda sa right side side space (indentation)
+
+      li {
+        padding: 4px 0 !important; // Digital Marketing aur Sales ke beech ka gap kam kiya
+        margin: 0 !important;
+        
+        a {
+          font-size: 14px; 
+          color: #555; 
+          display: inline-block;
+          line-height: 1.2; // Spacing ko compact rakhne ke liye
+          
+          &:hover {
+            color: #000; 
+          }
+        }
+      }
+    }
+  }
+}
+/*============= HEADER CSS AREA ENDS ===============*/

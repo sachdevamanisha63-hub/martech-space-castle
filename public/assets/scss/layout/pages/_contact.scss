@@ -1,0 +1,242 @@
+@use '../../utils/' as * ;
+
+/*============= CONTACT CSS AREA ===============*/
+.contact-inner-area {
+    position: relative;
+    z-index: 1;
+    .widget-contactbox {
+        background: #EFF1FF;
+        border-radius: 8px;
+        padding: 24px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        z-index: 1;
+        height: 150px;
+        &:hover {
+            &::after {
+                width: 100%;
+                left: 0;
+                transition: all .4s;
+                visibility: visible;
+                opacity: 1;
+            }
+            .content {
+                h4 {
+                    color: var(--ztc-text-text-1);
+                    transition: all .4s;
+                }
+                a {
+                    color: var(--ztc-text-text-1);
+                    opacity: 80%;
+                    transition: all .4s;
+                }
+                p {
+                    color: var(--ztc-text-text-1);
+                    opacity: 80%;
+                    transition: all .4s;
+                }
+            }
+        }
+        &::after {
+            background: var(--Main-Color, linear-gradient(90deg, #547ef7 0%, #726efc 100%));
+            position: absolute;
+            content: "";
+            height: 100%;
+            left: 50%;
+            width: 10px;
+            border-radius: 10px;
+            top: 0;
+            transition: all .4s;
+            visibility: hidden;
+            opacity: 0;
+            z-index: -1;
+        }
+        .icons {
+            height: 60px;
+            width: 60px;
+            text-align: center;
+            line-height: 60px;
+            display: inline-block;
+            transition: all .4s;
+            background: var(--Main-Color, linear-gradient(90deg, #547ef7 0%, #726efc 100%));
+            border-radius: 50%;
+        }
+        .content {
+            padding-left: 25px;
+            width: 85%;
+        @media #{$md} {
+             padding-left: 12px !important;
+        }
+            h4 {
+                color: var(--ztc-text-text-2);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s18);
+                font-style: normal;
+                font-weight: var(--ztc-weight-semibold);
+                line-height: 18px; 
+                transition: all .4s;         
+            }
+            a {
+                color: var(--ztc-text-text-3);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 22px;
+                display: inline-block;
+                transition: all .4s;
+                margin-top: 10px;        
+            }
+             a:hover {
+                color: var(--ztc-text-text-3);       
+            }
+            p {
+                color: var(--ztc-text-text-3);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 22px;
+                display: inline-block;
+                transition: all .4s;
+                margin-top: 10px;        
+            }
+        }
+    }
+
+    .contact-author-boxarea {
+        position: relative;
+        z-index: 1;
+        background: #EFF1FF;
+        border-radius: 8px;
+        padding: 32px;
+        @media #{$xs} {
+            margin-top: 30px;
+            padding: 32px 20px;
+        }
+        @media #{$md} {
+            margin-top: 30px;
+        }
+        h3 {
+            color: var(--ztc-text-text-2);
+            font-family: var(--ztc-family-font1);
+            font-size: var(--ztc-font-size-font-s24);
+            font-style: normal;
+            font-weight: var(--ztc-weight-semibold);
+            line-height: 24px; 
+            display: inline-block;       
+        }
+        .input-area {
+            input {
+                width: 100%;
+                color: var(--ztc-text-text-2);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 16px;
+                background: var(--ztc-bg-bg-1);
+                border-radius: 4px;
+                padding: 15px;
+                margin-top: 16px;
+                &::placeholder {
+                    color: var(--ztc-text-text-2);
+                    font-family: var(--ztc-family-font1);
+                    font-size: var(--ztc-font-size-font-s16);
+                    font-style: normal;
+                    font-weight: var(--ztc-weight-medium);
+                    line-height: 16px;
+                    opacity: 0.7;
+                }       
+            }
+
+            select {
+                width: 100%;
+                color: var(--ztc-text-text-2);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 16px;
+                background: var(--ztc-bg-bg-1);
+                border-radius: 4px;
+                padding: 15px;
+                margin-top: 16px;
+                border: 0px;
+               border: 0px solid var(--ztc-border-border-1); // update this line
+                &:focus {
+                    outline: none;
+                    border-color: var(--ztc-border-focus); }   
+                option {
+                    color: var(--ztc-text-text-2);
+                    font-family: var(--ztc-family-font1);
+                    font-size: var(--ztc-font-size-font-s16);
+                    font-style: normal;
+                    font-weight: var(--ztc-weight-medium);
+                    line-height: 16px;
+                    opacity: 0.7;
+                    border: 1px solid var(--theme);
+                }   
+            }
+               
+            .form-control{
+                padding-left: 50px ;
+                width: 100%;
+                color: var(--ztc-text-text-2);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 16px;
+                background: var(--ztc-bg-bg-1);
+                border-radius: 4px;
+                // padding: 18px;
+                margin-top: 16px !important;
+                border: 0px;
+               border: 0px solid var(--ztc-border-border-1); // update this line
+                &:focus {
+                    outline: none;
+                    border-color: var(--ztc-border-focus); }
+                    box-shadow: none;
+            }
+            textarea {
+                width: 100%;
+                color: var(--ztc-text-text-2);
+                font-family: var(--ztc-family-font1);
+                font-size: var(--ztc-font-size-font-s16);
+                font-style: normal;
+                font-weight: var(--ztc-weight-medium);
+                line-height: 16px;
+                background: var(--ztc-bg-bg-1);
+                border-radius: 4px;
+                padding: 15px;
+                margin-top: 16px;
+                height: 160px;
+                &::placeholder {
+                    color: var(--ztc-text-text-2);
+                    font-family: var(--ztc-family-font1);
+                    font-size: var(--ztc-font-size-font-s16);
+                    font-style: normal;
+                    font-weight: var(--ztc-weight-medium);
+                    line-height: 16px;
+                    opacity: 0.7;
+                }       
+            }
+            button {
+                width: 100%;
+                text-align: center;
+                border: none;
+                outline: none;
+            }
+        }
+    }
+}
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/*============= CONTACT CSS AREA ENDS===============*/

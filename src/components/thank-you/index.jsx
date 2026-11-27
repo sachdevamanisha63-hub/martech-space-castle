@@ -1,0 +1,18 @@
+import React from "react";
+import Footer from "@/src/layout/Footer/Footer";
+import Header from "@/src/layout/TopBar/Header";
+import CTA from '@/src/layout/CTA';
+import Hero from './Ty-area';
+
+const HomeOne = () => {
+  return (
+    <>
+      <Header />
+      <Hero />
+      <CTA />
+      <Footer />
+    </>
+  );
+};
+
+export default HomeOne;

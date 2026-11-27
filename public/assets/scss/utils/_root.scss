@@ -1,0 +1,56 @@
+@use './colors'  as *;
+@use './fonts-s'  as *;
+@use './typography'  as *;
+
+:root{
+     --body: #fff;
+     --black: #000;
+     --white: #fff;
+     --theme: #547EF7;
+     --theme2: #36F3CD;
+     --theme3: #ED41F5;
+     --header: #032956;
+     --text: #504E4E;
+     --border: #E5E5E5;
+     --bg: #F6F3FE;
+     --box-shadow: 0px 4px 25px 0px rgba(0, 0, 0, 0.06);
+
+     //Colors Declearations
+     @each $color, $shades in $colors {
+          @each $shade, $value in $shades {
+          --ztc-#{$color}-#{$shade}: #{$value};
+          }
+     }
+
+ @each $font-size, $shades in $fonts-size {
+     @each $shade, $value in $shades {
+          --ztc-#{$font-size}-#{$shade}: #{$value};
+     }
+ }
+ @each $weight, $shades in $fonts-size {
+     @each $shade, $value in $shades {
+          --ztc-#{$weight}-#{$shade}: #{$value};
+     }
+ }
+ 
+ @each $specing, $shades in $height {
+     @each $shade, $value in $shades {
+          --ztc-#{$specing}-#{$shade}: #{$value};
+     }
+ }
+
+ @each $weight, $shades in $fontsweight {
+     @each $shade, $value in $shades {
+          --ztc-#{$weight}-#{$shade}: #{$value};
+     }
+ }
+ 
+ //Fonts Family
+ @each $family, $shades in $fontsfamily {
+     @each $shade, $value in $shades {
+          --ztc-#{$family}-#{$shade}: #{$value};
+     }
+ }
+
+}
+
